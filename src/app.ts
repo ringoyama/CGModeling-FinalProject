@@ -195,7 +195,7 @@ class ThreeJSContainer {
             });
             return object;
         }
-        const mesh = loadOBJ("/dolphin.obj", "/dolphin.mtl");
+        const mesh = loadOBJ("./dolphin.obj", "./dolphin.mtl");
         this.scene.add(mesh);
 
         //らせん状のトーラス型パーティクル
